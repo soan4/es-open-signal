@@ -43,6 +43,12 @@
     "direction": "up",
     "change_pct": 0.0876,
     "calculated_at_utc": "2026-12-02T14:18:00.686554+00:00",
-    "signal_bar_end_et": "2026-12-02 09:10 ET"
+    "signal_bar_end_et": "2026-12-02 09:10 ET",
+    "previous_close": 7404.2002,
+    "spx_open": 7390.6802,
+    "actual_direction": "down",
+    "actual_gap_pct": -0.1826,
+    "correct": false,
+    "verified_at_utc": "2026-12-02T16:47:49.201514+00:00"
   }
 ]

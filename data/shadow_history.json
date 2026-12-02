@@ -47,6 +47,10 @@
     "es_change_pct": 0.0876,
     "nq_change_pct": -0.4597,
     "calculated_at_utc": "2026-12-02T14:18:00.839639+00:00",
-    "signal_bar_end_et": "2026-12-02 09:10 ET"
+    "signal_bar_end_et": "2026-12-02 09:10 ET",
+    "graded": true,
+    "actual_direction": "down",
+    "actual_gap_pct": -0.1826,
+    "correct": null
   }
 ]

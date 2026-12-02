@@ -1,14 +1,14 @@
 {
-  "date": "2026-10-13",
+  "date": "2026-12-02",
   "status": "verified",
   "model": "ES_overnight_direction_5m_delayed_v1",
-  "signal_direction": "down",
+  "signal_direction": "up",
   "source": "Yahoo Finance ^GSPC daily OHLC (unofficial, delayed)",
-  "previous_session": "2026-10-12",
-  "previous_close": 7807.2402,
-  "spx_open": 7795.27,
+  "previous_session": "2026-12-01",
+  "previous_close": 7404.2002,
+  "spx_open": 7390.6802,
   "actual_direction": "down",
-  "actual_gap_pct": -0.15332,
-  "correct": true,
-  "verified_at_utc": "2026-10-13T19:31:15.012213+00:00"
+  "actual_gap_pct": -0.1826,
+  "correct": false,
+  "verified_at_utc": "2026-12-02T16:47:49.201514+00:00"
 }
