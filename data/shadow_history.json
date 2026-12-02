@@ -34,5 +34,19 @@
     "actual_direction": "down",
     "actual_gap_pct": -0.15332,
     "correct": true
+  },
+  {
+    "date": "2026-12-02",
+    "model": "ES_NQ_agreement_delayed_v2",
+    "status": "ready",
+    "source": "Yahoo Finance NQ=F delayed",
+    "decision": "hold",
+    "agreement": false,
+    "es_direction": "up",
+    "nq_direction": "down",
+    "es_change_pct": 0.0876,
+    "nq_change_pct": -0.4597,
+    "calculated_at_utc": "2026-12-02T14:18:00.839639+00:00",
+    "signal_bar_end_et": "2026-12-02 09:10 ET"
   }
 ]

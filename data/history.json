@@ -37,5 +37,12 @@
     "actual_gap_pct": -0.15332,
     "correct": true,
     "verified_at_utc": "2026-10-13T19:31:15.012213+00:00"
+  },
+  {
+    "date": "2026-12-02",
+    "direction": "up",
+    "change_pct": 0.0876,
+    "calculated_at_utc": "2026-12-02T14:18:00.686554+00:00",
+    "signal_bar_end_et": "2026-12-02 09:10 ET"
   }
 ]
