@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "created_at_utc": "2027-01-01T22:17:07.502407+00:00",
+  "created_at_utc": "2027-01-02T01:58:43.564401+00:00",
   "source": "GitHub archived before-open predictions + delayed Yahoo Finance ^GSPC",
   "notes": "Missed pre-open runs are never filled retrospectively. Non-prediction holds are not counted as hits.",
   "es": {
